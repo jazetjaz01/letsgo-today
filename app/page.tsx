@@ -1,75 +1,60 @@
-import { Apple, Percent, Play } from "lucide-react";
-import Image from "next/image";
+import { Watch } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { APP_STORE_URL, PLAY_STORE_URL, SITE_NAME } from "@/lib/site-config";
+
+const STEPS = [
+  {
+    title: "Dessin",
+    text: "Les premières esquisses du boîtier, du cadran et des aiguilles prennent forme.",
+  },
+  {
+    title: "Prototypage",
+    text: "Choix des matériaux, du mouvement et des finitions, testés pièce par pièce.",
+  },
+  {
+    title: "Lancement",
+    text: "Une première série limitée, pensée pour durer. Restez à l'écoute.",
+  },
+];
 
 export default function Home() {
   return (
     <div className="flex flex-col items-center">
-      <div className="mx-auto flex w-full max-w-(--breakpoint-xl) flex-col items-center gap-10 px-4 py-12 sm:px-6 lg:flex-row lg:gap-16 lg:px-8 lg:py-20">
-        <Image
-          src="/images/iphone-screen.jpg"
-          alt={`Aperçu de l'application ${SITE_NAME} sur smartphone`}
-          width={1108}
-          height={1268}
-          className="h-auto w-full max-w-xs shrink-0 sm:max-w-sm"
-          priority
-        />
-
-        <div className="flex flex-col items-center gap-6 text-center lg:items-start lg:text-left">
-          <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-            Covoiturez  avec {SITE_NAME}
-          </h1>
-          <p className="max-w-md text-lg text-justify">
-            Trouvez ou proposez un trajet en quelques clics, partout en France.
-            Économisez sur vos déplacements et voyagez à plusieurs, en toute
-            simplicité.
-          </p>
-
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Button
-              size="lg"
-              className="gap-2"
-              nativeButton={false}
-              render={
-                <Link href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" />
-              }
-            >
-              <Apple className="size-5" />
-              Télécharger sur l&apos;App Store
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="gap-2"
-              nativeButton={false}
-              render={
-                <Link href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" />
-              }
-            >
-              <Play className="size-5" />
-              Disponible sur Google Play
-            </Button>
-          </div>
+      <section className="mx-auto flex w-full max-w-(--breakpoint-md) flex-col items-center gap-6 px-4 py-20 text-center sm:px-6 lg:py-28">
+        <div className="flex size-16 items-center justify-center rounded-full border">
+          <Watch className="size-8 text-primary" strokeWidth={1.5} />
         </div>
-      </div>
 
-      <div className="mx-auto mb-20 flex w-full max-w-(--breakpoint-xl) flex-col items-center gap-4 px-4 text-center sm:px-6 ">
-       
-        <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-          0% de commission
-        </h2>
-        <p className="text-lg  text-justify">
-          Les plateformes de covoiturage ont peu à peu ajouté des frais qui
-          rendent les trajets partagés presque aussi chers qu&apos;un billet
-          de train. Chez {SITE_NAME}, le prix que vous fixez est le prix que
-          vous touchez : aucune commission n&apos;est prélevée, ni sur les
-          trajets, ni sur les réservations. 100% du prix revient au
-          conducteur.
+        <span className="rounded-full border px-3 py-1 text-xs font-medium uppercase tracking-widest text-muted-foreground">
+          En cours de conception
+        </span>
+
+        <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-5xl">
+          Une micro-marque de montres prend vie
+        </h1>
+
+        <p className="max-w-xl text-lg text-muted-foreground">
+          Nous concevons actuellement notre première montre : une pièce
+          soignée, produite en petite série, où chaque détail compte. Le
+          projet avance, et nous avons hâte de vous la présenter.
         </p>
-       
-      </div>
+
+        <Button size="lg" nativeButton={false} render={<Link href="/contact" />}>
+          Nous contacter
+        </Button>
+      </section>
+
+      <section className="mx-auto mb-20 grid w-full max-w-(--breakpoint-lg) gap-6 px-4 sm:grid-cols-3 sm:px-6">
+        {STEPS.map((step, i) => (
+          <div key={step.title} className="flex flex-col gap-2 rounded-xl border p-6">
+            <span className="text-sm font-medium text-muted-foreground">
+              0{i + 1}
+            </span>
+            <h2 className="text-lg font-semibold text-foreground">{step.title}</h2>
+            <p className="text-sm text-muted-foreground">{step.text}</p>
+          </div>
+        ))}
+      </section>
     </div>
   );
 }

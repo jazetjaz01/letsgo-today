@@ -8,14 +8,6 @@ const links = [
     title: "Contact",
     href: "/contact",
   },
-  {
-    title: "Conditions Générales",
-    href: "/conditions",
-  },
-  {
-    title: "Vie privée",
-    href: "/vie-privee",
-  },
 ];
 
 const Footer = () => {
@@ -24,7 +16,7 @@ const Footer = () => {
       <div className="mx-auto w-full max-w-screen-2xl divide-y">
         <div className="flex flex-col items-center justify-between gap-4 px-2 pt-3 pb-5 sm:flex-row">
           <Link className="flex items-center gap-2" href="/">
-            <Image src="/logo-100.svg" alt="Logo Let's Go covoiturage" width={24} height={24} />
+            <Image src="/logo-100.svg" alt={`Logo ${SITE_NAME}`} width={24} height={24} />
             <span className="font-semibold text-lg text-primary">{SITE_NAME}</span>
           </Link>
 
@@ -38,7 +30,7 @@ const Footer = () => {
         </div>
         <div className="flex flex-col-reverse items-center justify-between gap-4 px-2 pt-4 pb-2 sm:flex-row">
           <p className="font-medium text-muted-foreground text-sm">
-            Copyright &copy; {new Date().getFullYear()} {SITE_NAME}. Application de covoiturage
+            Copyright &copy; {new Date().getFullYear()} {SITE_NAME}. Micro-marque de montres
           </p>
 {/* Desktop Menu 
           <div className="flex items-center gap-4">
