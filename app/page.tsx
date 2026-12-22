@@ -1,4 +1,4 @@
-import { Watch } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
@@ -21,8 +21,15 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center">
       <section className="mx-auto flex w-full max-w-(--breakpoint-md) flex-col items-center gap-6 px-4 py-20 text-center sm:px-6 lg:py-28">
-        <div className="flex size-16 items-center justify-center rounded-full border">
-          <Watch className="size-8 text-primary" strokeWidth={1.5} />
+        <div className="w-full max-w-xl rounded-3xl border border-black/10 bg-[#efefef] p-4 shadow-sm sm:p-8">
+          <Image
+            src="/images/smart-watch.png"
+            alt="Vue de profil d'une montre en cours de conception"
+            width={606}
+            height={226}
+            className="h-auto w-full"
+            priority
+          />
         </div>
 
         <span className="rounded-full border px-3 py-1 text-xs font-medium uppercase tracking-widest text-muted-foreground">
@@ -30,11 +37,11 @@ export default function Home() {
         </span>
 
         <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-5xl">
-          Une micro-marque de montres prend vie
+          Bienvenue à tous !
         </h1>
 
         <p className="max-w-xl text-lg text-muted-foreground">
-          Nous concevons actuellement notre première montre : une pièce
+          Nous concevons actuellement une  montre : une pièce
           soignée, produite en petite série, où chaque détail compte. Le
           projet avance, et nous avons hâte de vous la présenter.
         </p>

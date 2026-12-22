@@ -40,7 +40,7 @@ const Contact = () => (
             href="https://map.google.com"
             target="_blank"
           >
-            Merci Immobilier <br /> 7 Avenue de Banyuls sur Mer <br /> 66100 Perpignan
+            Letsgo today <br /> 7 Avenue de Banyuls sur Mer <br /> 66100 Perpignan
           </Link>
         </div>
         <div className="flex flex-col items-center text-center">
