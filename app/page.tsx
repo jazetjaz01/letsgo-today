@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
@@ -20,20 +19,8 @@ const STEPS = [
 export default function Home() {
   return (
     <div className="flex flex-col items-center">
-      <section className="mx-auto flex w-full max-w-(--breakpoint-lg) flex-col items-center gap-10 px-4 py-16 sm:px-6 md:flex-row md:gap-12 lg:gap-16 lg:py-24">
-        <div className="w-full max-w-lg shrink-0 overflow-hidden rounded-3xl border border-black/10 shadow-sm md:w-96 lg:w-[30rem]">
-          <Image
-            src="/images/smart-watch.jpeg"
-            alt="Croquis de la montre en cours de conception"
-            width={1248}
-            height={832}
-            className="h-auto w-full"
-            sizes="(max-width: 768px) 100vw, 480px"
-            priority
-          />
-        </div>
-
-        <div className="flex flex-col items-center gap-5 text-center md:items-start md:text-left">
+      <section className="mx-auto flex w-full max-w-(--breakpoint-md) flex-col items-center px-4 py-16 sm:px-6 lg:py-24">
+        <div className="flex flex-col items-center gap-5 text-center">
           <span className="rounded-full border px-3 py-1 text-xs font-medium uppercase tracking-widest text-muted-foreground">
             En cours de conception
           </span>
