@@ -21,13 +21,14 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center">
       <section className="mx-auto flex w-full max-w-(--breakpoint-md) flex-col items-center gap-6 px-4 py-20 text-center sm:px-6 lg:py-28">
-        <div className="w-full max-w-xl rounded-3xl border border-black/10 bg-[#efefef] p-4 shadow-sm sm:p-8">
+        <div className="w-full max-w-sm overflow-hidden rounded-3xl border border-black/10 shadow-sm">
           <Image
-            src="/images/smart-watch.png"
-            alt="Vue de profil d'une montre en cours de conception"
-            width={606}
-            height={226}
+            src="/images/croquis-montre.jpg"
+            alt="Croquis de la montre en cours de conception"
+            width={1086}
+            height={1448}
             className="h-auto w-full"
+            sizes="(max-width: 640px) 100vw, 384px"
             priority
           />
         </div>
