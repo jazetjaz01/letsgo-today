@@ -33,16 +33,16 @@ export default function Home() {
           />
         </div>
 
-        <div className="flex flex-col items-center gap-6 text-center md:items-start md:text-left">
+        <div className="flex flex-col items-center gap-5 text-center md:items-start md:text-left">
           <span className="rounded-full border px-3 py-1 text-xs font-medium uppercase tracking-widest text-muted-foreground">
             En cours de conception
           </span>
 
-          <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-5xl">
+          <h1 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
             Bienvenue à tous !
           </h1>
 
-          <p className="max-w-xl text-lg text-muted-foreground">
+          <p className="max-w-xl text-base text-muted-foreground">
             Nous concevons actuellement une  montre : une pièce
             soignée, produite en petite série, où chaque détail compte. Le
             projet avance, et nous avons hâte de vous la présenter.
@@ -57,10 +57,10 @@ export default function Home() {
       <section className="mx-auto mb-20 grid w-full max-w-(--breakpoint-lg) gap-6 px-4 sm:grid-cols-3 sm:px-6">
         {STEPS.map((step, i) => (
           <div key={step.title} className="flex flex-col gap-2 rounded-xl border p-6">
-            <span className="text-sm font-medium text-muted-foreground">
+            <span className="text-xs font-medium text-muted-foreground">
               0{i + 1}
             </span>
-            <h2 className="text-lg font-semibold text-foreground">{step.title}</h2>
+            <h2 className="text-base font-semibold text-foreground">{step.title}</h2>
             <p className="text-sm text-muted-foreground">{step.text}</p>
           </div>
         ))}
